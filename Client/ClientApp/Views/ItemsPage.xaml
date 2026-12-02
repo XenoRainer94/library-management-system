@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="ClientApp.Views.ItemsPage" Title="Книги">
+ <VerticalStackLayout Padding="24" Spacing="12"><Label Text="Книги" FontSize="26" FontAttributes="Bold"/><Button Text="Оновити" Command="{Binding ReloadCommand}"/><Label Text="{Binding Message}"/><CollectionView ItemsSource="{Binding Books}" HeightRequest="500"><CollectionView.ItemTemplate><DataTemplate><VerticalStackLayout Padding="8"><Label Text="{Binding Title}" FontAttributes="Bold"/><Label Text="{Binding Author}"/><Label Text="{Binding Status}"/><Button Text="Обрати" Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.SelectCommand}" CommandParameter="{Binding .}"/></VerticalStackLayout></DataTemplate></CollectionView.ItemTemplate></CollectionView></VerticalStackLayout>
+</ContentPage>

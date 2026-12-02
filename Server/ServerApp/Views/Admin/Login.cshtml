@@ -1,0 +1,4 @@
+@{ViewData["Title"]="Вхід";}
+<h1>Адміністратор бібліотеки</h1>
+<p class="text-danger">@ViewBag.Error</p>
+<form method="post"><div class="mb-3"><label>Логін</label><input name="username" class="form-control" required /></div><div class="mb-3"><label>Пароль</label><input name="password" type="password" class="form-control" required /></div><button class="btn btn-primary">Увійти</button></form>

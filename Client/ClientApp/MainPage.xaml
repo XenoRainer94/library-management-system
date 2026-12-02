@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="ClientApp.MainPage" Title="Вхід">
+ <VerticalStackLayout Padding="24" Spacing="12"><Label Text="Бібліотека" FontSize="28" FontAttributes="Bold"/><Entry Placeholder="Email" Text="{Binding Email}" Keyboard="Email"/><Entry Placeholder="Пароль" Text="{Binding Password}" IsPassword="True"/><Button Text="Увійти" Command="{Binding LoginCommand}"/><Label Text="{Binding Message}" TextColor="DarkBlue"/></VerticalStackLayout>
+</ContentPage>

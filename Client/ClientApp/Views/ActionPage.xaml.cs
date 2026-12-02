@@ -1,2 +1,2 @@
 namespace ClientApp.Views;
-public partial class ActionPage : ContentPage { public ActionPage(ViewModels.MainViewModel vm){InitializeComponent();BindingContext=vm;} }
+public partial class ActionPage : ContentPage { public ActionPage(ViewModels.ActionViewModel vm){InitializeComponent();BindingContext=vm;} }

@@ -1,2 +1,2 @@
 namespace ClientApp.Views;
-public partial class ItemsPage : ContentPage { public ItemsPage(ViewModels.MainViewModel vm){InitializeComponent();BindingContext=vm;} }
+public partial class ItemsPage : ContentPage { public ItemsPage(ViewModels.ItemsViewModel vm){InitializeComponent();BindingContext=vm;} }
